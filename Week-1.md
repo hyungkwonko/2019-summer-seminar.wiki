@@ -105,6 +105,25 @@ each iteration, rather than just one.
 <br><br>
 
 ## *Implementation* 💻
+The code is almost the same as what is given at the video, except for the modularization. 
+```python
+class Lab3:
+    def __init__(self, id, ep):
+        gym.envs.registration.register(id=id, entry_point=ep, kwargs={'map_name':'4x4', 'is_slippery':False})
+        self.env = gym.make(id)
+        self.env.render()
+```
+- The class `Lab3` is like `Lab2` in the previous code, but color code is removed.
+
+```python
+# source: https://gist.github.com/stober/1943451
+def rargmax(vector):
+    # Argmax that chooses randomly among eligible maximum idices.
+    m = np.amax(vector)
+    indices = np.nonzero(vector == m)[0]
+    return pr.choice(indices)
+```
+- This part is to get access of random direction to the next move.
 
 <br><br>
 
