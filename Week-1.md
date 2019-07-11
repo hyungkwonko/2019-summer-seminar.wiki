@@ -68,17 +68,17 @@ if __name__ == "__main__":
 It runs well on command prompt, not in IDE such as Pycharm. Especially, the color is making trouble.
 
 ### Finding the right path 
-[](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img1.png)
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img1.png)
 
 <br>
 
 ### If it meets a hole
-[](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img2.png)
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img2.png)
 
 <br>
 
 ### If pressed something else
-[](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img3.png)
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img3.png)
 
 <br>
 
