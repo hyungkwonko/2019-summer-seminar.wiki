@@ -1,0 +1,1 @@
+This repo covers the 2019 summer seminar @ SNU HCIL.
