@@ -129,8 +129,10 @@ def rargmax(vector):
 
 ## *Result* 😄
 ![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img4.png)
-![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img5.png)
+- Except for the first few steps, others seem to have a good result.
 
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img5.png)
+- When running on Windows command prompt, it worked well.
 
 <br><br>
 
