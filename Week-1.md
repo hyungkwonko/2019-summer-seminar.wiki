@@ -87,11 +87,22 @@ It runs well on command prompt, not in IDE such as Pycharm. Especially, the colo
 # [](#header-1)<span style="color:#088A08"> *Week 1-2: Dummy Q Learning* </span>
 
 ## *Goal* 🥅
-To understand the basic concept of Dummy Q-learning by implementing elementary level Python code.
+To understand the basic concept of Q-learning by implementing elementary level Python code.
 
 <br><br>
 
-## *Dummy Q-learning* 📣
+## *Q-learning in Frozen Lake* 📣
+Unlike us, the agent can only check the current state. As being random can lower the possibility of reaching the goal, we use `Q` which is like a hint from the past experience to ask whether the next step is safe or not.
+
+More firm meaning of Q-learning is well written in the original paper, so I've copied it below for reference.
+> Q learning (Watkins, 1989) is a simple way for agents to learn how to act optimally in controlled Markovian
+domains. It amounts to an incremental method for dynamic programming which imposes limited computational
+demands. It works by successively improving its evaluations of the quality of particular actions at particular states.
+This paper presents and proves in detail a convergence theorem for Q learning based on that outlined in Watkins
+(1989). We show that 0~-learning converges to the optimum action-values with probability 1 so long as all actions
+are repeatedly sampled in all states and the action-values are represented discretely. We also sketch extensions
+to the cases of non-discounted, but absorbing, Markov environments, and where many O~ values can be changed
+each iteration, rather than just one. 
 
 <br><br>
 
@@ -107,5 +118,8 @@ To understand the basic concept of Dummy Q-learning by implementing elementary l
 <br><br>
 
 ## *Reference* 📚 
-- [Lab 2: Playing OpenAI GYM Games by Sung KIM](https://www.youtube.com/watch?v=xvDAURQVDhk&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=3)
-- [Lab 3: Dummy Q-learning (table) by Sung KIM](https://www.youtube.com/watch?v=yOBKtGU6CG0&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=5)
+[1] [Lab 2: Playing OpenAI GYM Games by Sung KIM](https://www.youtube.com/watch?v=xvDAURQVDhk&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=3)
+
+[2] [Lab 3: Dummy Q-learning (table) by Sung KIM](https://www.youtube.com/watch?v=yOBKtGU6CG0&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=5)
+
+[3] Watkins, C. J. C. H., and Dayan, P. (1992). Q-learning. Machine Learning, 8, 279-292.
