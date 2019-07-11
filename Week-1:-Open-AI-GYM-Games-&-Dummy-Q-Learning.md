@@ -3,15 +3,12 @@
 ## *Goal 🥅*
 To learn how to play with OpenAI GYM games using Python.
 
+<br><br><br>
+
 ## *implementation 💻*
 Most of the codes are implemented the same as the original one written by S. Kim. To point out, instead of run all at once, I modularized it and used `input()` instead of using `termios` since it is impossible to run it on Windows.
 
 ```python
-import gym
-from gym.envs.registration import register
-import colorama as cr
-
-# set MACRO as global var
 LEFT = 0
 DOWN = 1
 RIGHT = 2
@@ -23,15 +20,20 @@ arrow_keys = {
     'd' : RIGHT,
     'a' : LEFT
 }
+```
+- The MACRO is defined as global variables.
 
-# setting module
+```python
 class Lab2:
     def __init__(self, id, ep):
         cr.init(autoreset=True)
         gym.envs.registration.register(id=id, entry_point=ep, kwargs={'map_name':'4x4', 'is_slippery':False})
         self.env = gym.make(id)
         self.env.render()
+```
+- We can change the settings.
 
+```python
 # run program
 if __name__ == "__main__":
     env = Lab2('FrozenLake-v3', 'gym.envs.toy_text:FrozenLakeEnv').env
@@ -58,7 +60,12 @@ if __name__ == "__main__":
             print("Finished with reward", reward)
             break
 ```
+- Main part of the code. I modified a little bit to run continuously even if the coder typed something else only if it is not 'q' that quits the program.
+
 <br><br><br>
+
+## *Result 😄*
+
 
 # [](#header-1)<span style="color:#088A08"> *Week 1-2: Dummy Q Learning* </span>
 
