@@ -92,7 +92,7 @@ To understand the basic concept of Q-learning by implementing elementary level P
 <br><br>
 
 ## *Q-learning in Frozen Lake* 📣
-Unlike us, the agent can only check the current state, thereby reaching out to the goal is not easy for it. To solve this problem, we need to have a rule, so-called policy, to follow. It is natural that the right policy will take the agent to the right goal. When setting it, we use `Q` that is like a hint from the past experience to ask whether the next step is safe or not. Depending on the action of an agent, it will get the immediate reward that is accumulated on the `Q` as time on. More firm meaning of Q-learning is well written in the original paper, so I've copied it below for reference.
+Unlike us, the agent can only check the current state, thereby reaching out to the goal is not easy for it. To solve this problem, we need to have a rule, so-called policy, to follow. It is natural that the right policy will take the agent to the right goal. When setting it, we use `Q` that is like a hint from the past experience to ask whether the next step is safe or not. Depending on the action of an agent, it will get the immediate reward that is accumulated on the `Q` as time on. More firm meaning of Q-learning is well written in the original paper [3], so I've copied it below for reference.
 > Q learning (Watkins, 1989) is a simple way for agents to learn how to act optimally in controlled Markovian
 domains. It amounts to an incremental method for dynamic programming which imposes limited computational
 demands. It works by successively improving its evaluations of the quality of particular actions at particular states.
@@ -100,7 +100,7 @@ This paper presents and proves in detail a convergence theorem for Q learning ba
 (1989). We show that 0~-learning converges to the optimum action-values with probability 1 so long as all actions
 are repeatedly sampled in all states and the action-values are represented discretely. We also sketch extensions
 to the cases of non-discounted, but absorbing, Markov environments, and where many O~ values can be changed
-each iteration, rather than just one. 
+each iteration, rather than just one (Watkins et al., 1992).
 
 <br><br>
 
