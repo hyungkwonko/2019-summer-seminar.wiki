@@ -1,11 +1,11 @@
 # [](#header-1)<span style="color:#088A08"> *Week 1-1: OpenAI GYM Games* </span>
 
-## *Goal 🥅*
+## *Goal* 🥅
 To learn how to play with OpenAI GYM games using Python.
 
 <br><br>
 
-## *implementation 💻*
+## *Implementation* 💻
 Most of the codes are implemented the same as the original one written by S. Kim. To point out, instead of run all at once, I modularized it and used `input()` instead of using `termios` since it is impossible to run it on Windows.
 
 ```python
@@ -85,6 +85,17 @@ It runs well on command prompt, not in IDE such as Pycharm. Especially, the colo
 <br><br>
 
 # [](#header-1)<span style="color:#088A08"> *Week 1-2: Dummy Q Learning* </span>
+
+## *Goal* 🥅
+To understand the basic concept of Dummy Q-learning by implementing elementary level Python code.
+
+<br><br>
+
+## *Dummy Q-learning* 📣
+
+<br><br>
+
+## *Implementation* 💻
 
 <br><br>
 
