@@ -3,7 +3,7 @@
 ## *Goal 🥅*
 To learn how to play with OpenAI GYM games using Python.
 
-<br><br><br>
+<br><br>
 
 ## *implementation 💻*
 Most of the codes are implemented the same as the original one written by S. Kim. To point out, instead of run all at once, I modularized it and used `input()` instead of using `termios` since it is impossible to run it on Windows.
@@ -62,12 +62,15 @@ if __name__ == "__main__":
 ```
 - Main part of the code. I modified a little bit to run continuously even if the coder typed something else only if it is not 'q' that quits the program.
 
-<br><br><br>
+<br><br>
 
-## *Result 😄*
+## *Result* 😄
 
 
 # [](#header-1)<span style="color:#088A08"> *Week 1-2: Dummy Q Learning* </span>
 
+<br><br>
+
 ## *Reference* 📚 
 - [Lab 2: Playing OpenAI GYM Games by Sung KIM](https://www.youtube.com/watch?v=xvDAURQVDhk&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=3)
+- [Lab 3: Dummy Q-learning (table) by Sung KIM](https://www.youtube.com/watch?v=yOBKtGU6CG0&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=5)
