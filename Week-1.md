@@ -92,9 +92,7 @@ To understand the basic concept of Q-learning by implementing elementary level P
 <br><br>
 
 ## *Q-learning in Frozen Lake* 📣
-Unlike us, the agent can only check the current state. As being random can lower the possibility of reaching the goal, we use `Q` which is like a hint from the past experience to ask whether the next step is safe or not.
-
-More firm meaning of Q-learning is well written in the original paper, so I've copied it below for reference.
+Unlike us, the agent can only check the current state. As being random can lower the possibility of reaching the goal, we use `Q` which is like a hint from the past experience to ask whether the next step is safe or not. More firm meaning of Q-learning is well written in the original paper, so I've copied it below for reference.
 > Q learning (Watkins, 1989) is a simple way for agents to learn how to act optimally in controlled Markovian
 domains. It amounts to an incremental method for dynamic programming which imposes limited computational
 demands. It works by successively improving its evaluations of the quality of particular actions at particular states.
