@@ -99,7 +99,7 @@ demands. It works by successively improving its evaluations of the quality of pa
 This paper presents and proves in detail a convergence theorem for Q learning based on that outlined in Watkins
 (1989). We show that 0~-learning converges to the optimum action-values with probability 1 so long as all actions
 are repeatedly sampled in all states and the action-values are represented discretely. We also sketch extensions
-to the cases of non-discounted, but absorbing, Markov environments, and where many O~ values can be changed
+to the cases of non-discounted, but absorbing, Markov environments, and where many Q values can be changed
 each iteration, rather than just one (Watkins et al., 1992).
 
 <br><br>
