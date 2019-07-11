@@ -99,6 +99,13 @@ To understand the basic concept of Dummy Q-learning by implementing elementary l
 
 <br><br>
 
+## *Result* 😄
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img4.png)
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img5.png)
+
+
+<br><br>
+
 ## *Reference* 📚 
 - [Lab 2: Playing OpenAI GYM Games by Sung KIM](https://www.youtube.com/watch?v=xvDAURQVDhk&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=3)
 - [Lab 3: Dummy Q-learning (table) by Sung KIM](https://www.youtube.com/watch?v=yOBKtGU6CG0&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=5)
