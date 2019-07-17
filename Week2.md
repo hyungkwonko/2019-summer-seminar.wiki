@@ -18,13 +18,46 @@ During the training, `Gamma` - a number between 0 and 1 - is multiplied to futur
 <br><br>
 
 ## *Implementation* 💻
-Most of the codes are imple
+```python
+            # The Q-Table learning algorithm
+            while not done:
+                if(noise):
+                    # Add noise - Choose an action by greedily (with noise) picking from Q table
+                    action = np.argmax(Q[state, :] + np.random.randn(1, self.env.action_space.n) / (i+1))
+                else:
+                    # Choose an action by e value
+                    if(np.random.rand(1) < e):
+                        action = self.env.action_space.sample()
+                    else:
+                        action = np.argmax(Q[state, :])
+```
+I've put two algorithms into if conditional statement, so we can choose and use one of them.
+
+```python
+# run program
+if __name__ == "__main__":
+    # Set env
+    l4 = Lab4('FrozenLake-v3', 'gym.envs.toy_text:FrozenLakeEnv')
+    
+    # User choose
+    noise = input("E/E(0) or Noise(1)? ")
+    
+    # Run algorithm
+    Q, rList = l4.algorithm(iter = num_episodes, noise = int(noise), gamma = gamma)
+```
+The user can type in 0(E/E) or 1(Noise).
 
 <br><br>
 
 ## *Result* 😄
-![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img4.png)
-- Except for the first few steps, others seem to have a good result.
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img6.png)
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img7.png)
+- Success rate changed from run to run but the average was between 0.8 ~ 0.9. 
+
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img8.png)
+![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img9.png)
+- When running with the Noise, the accuracy was higher than the previous method. 
+
 
 <br><br>
 
