@@ -1,7 +1,13 @@
 # *Week 2: Q-learning exploit & exploration and discounted reward*
 
 ## *Exploit & Exploration:: E-greedy*
-`Exploit` means to go with the previous solution we found already. On the other hand, `Exploration` means - like its original meaning - finding a new path with a random number `e`, which may differ from the previous one. This technique can be used to achieve the best solution for the given problem since it's easy to end up with one of the local optima. As the ratio of `Exploit` to `Exploration` depends a lot on the e-value, it is important to find the best one. For example, we can set e = 0.1. Then whether to explot or explore is determined by the relationship between 0.1(`e`) and the random number. We can use decaying E-greedy as well, which is to make the `e` value conservative(small) as the training time goes on.
+`Exploit` means to go with the previous solution we found already. On the other hand, `Exploration` means - like its original meaning - finding a new path with a random number `e`, which may differ from the previous one. This technique can be used to achieve the best solution for the given problem since it's easy to end up with one of the local optima. As the ratio of `Exploit` to `Exploration` depends a lot on the e-value, it is important to find the best one. For example, we can set e = 0.1. Then whether to exploit or explore is determined by the relationship between 0.1(`e`) and the random number. There exist many modified forms. Some of the examples are listed below.
+
+### Decaying E-greedy
+This is to make the `e` value conservative(small) as the training time goes on.
+
+### Adding random noise
+This is to add a random noise for each element in the list.
 
 
 <br><br>
