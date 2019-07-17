@@ -1,12 +1,7 @@
 # *Week 2: Q-learning exploit & exploration and discounted reward*
 
 ## *Exploit & Exploration:: E-greedy*
-`Exploration` means 
-On the other hand, `exploit`
-
-This technique can be used to achieve the best solution for the given problem since it's easy to end up finding one of the local optima.
-
-It depends on the e-value 
+`Exploit` means to go with the previous solution we found already. On the other hand, `Exploration` means - like its original meaning - finding a new path with a random number `e`, not the previous one. This technique can be used to achieve the best solution for the given problem since it's easy to end up with one of the local optima. As the ratio of `Exploit` to `Exploration` depends a lot on the e-value, it is important to find the best `e` value.
 
 
 <br><br>
