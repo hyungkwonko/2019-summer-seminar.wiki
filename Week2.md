@@ -2,8 +2,7 @@
 
 ## *Exploit & Exploration*
 
-#### Exploit:
-iwiw wi iw
+#### Exploit: iwiw wi iw
 
 #### Exploration:
 dd
