@@ -1,13 +1,12 @@
-## *Week 2: Q-learning exploit & exploration and discounted reward*
+# *Week 2: Q-learning exploit & exploration and discounted reward*
 
+## *Exploit & Exploration:: E-greedy*
+`Exploration` means 
+On the other hand, `exploit`
 
+This technique can be used to achieve the best solution for the given problem since it's easy to end up finding one of the local optima.
 
-## *Exploit & Exploration*
-
-#### Exploit: iwiw wi iw
-
-#### Exploration:
-dd
+It depends on the e-value 
 
 
 <br><br>
