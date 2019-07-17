@@ -19,17 +19,17 @@ During the training, `Gamma` - a number between 0 and 1 - is multiplied to futur
 
 ## *Implementation* 💻
 ```python
-            # The Q-Table learning algorithm
-            while not done:
-                if(noise):
-                    # Add noise - Choose an action by greedily (with noise) picking from Q table
-                    action = np.argmax(Q[state, :] + np.random.randn(1, self.env.action_space.n) / (i+1))
-                else:
-                    # Choose an action by e value
-                    if(np.random.rand(1) < e):
-                        action = self.env.action_space.sample()
-                    else:
-                        action = np.argmax(Q[state, :])
+# The Q-Table learning algorithm
+while not done:
+  if(noise):
+    # Add noise - Choose an action by greedily (with noise) picking from Q table
+    action = np.argmax(Q[state, :] + np.random.randn(1, self.env.action_space.n) / (i+1))
+  else:
+    # Choose an action by e value
+      if(np.random.rand(1) < e):
+        action = self.env.action_space.sample()
+      else:
+        action = np.argmax(Q[state, :])
 ```
 I've put two algorithms into if conditional statement, so we can choose and use one of them.
 
