@@ -1,7 +1,13 @@
 # [](#header-1)<span style="color:#088A08"> *Week 2: Q-learning exploit & exploration and discounted reward* </span>
 
-## *Goal* 🥅
-To learn how to play with OpenAI GYM games using Python.
+## *Exploit & Exploration*
+
+#### Exploit:
+iwiw wi iw
+
+#### Exploration:
+dd
+
 
 <br><br>
 
