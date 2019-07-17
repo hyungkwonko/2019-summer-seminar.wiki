@@ -1,4 +1,6 @@
-# [](#header-1)<span style="color:#088A08"> *Week 2: Q-learning exploit & exploration and discounted reward* </span>
+## *Week 2: Q-learning exploit & exploration and discounted reward*
+
+
 
 ## *Exploit & Exploration*
 
