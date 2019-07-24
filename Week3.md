@@ -49,7 +49,7 @@ We can use either one hot vectorization or reshape for the variable to fit in th
 ## *Result* 😄
 ![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img10.png)
 ![](https://github.com/hyungkwonko/2019-summer-seminar/blob/master/img/img11.png)
-- We can use the GPU as the message says. Will cover how to do this later on.
+- We can use the speed up as the message in the background of command prompt says. Will cover how to do this later on.
 
 <br><br>
 
