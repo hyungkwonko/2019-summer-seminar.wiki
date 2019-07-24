@@ -31,7 +31,7 @@ def one_hot(self, x):
 # reshape
 x = np.reshape(s, [1, self.input_size])
 ```
-We can use either one hot vectorization or reshape for the variable to fit in the model. The rest of it is pretty much the same as we have done.
+We can use either one hot vectorization or reshape for the variable to fit in the model. The rest of it is pretty much the same as what we have done.
 
 <br><br>
 
