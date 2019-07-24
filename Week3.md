@@ -9,11 +9,13 @@ the output of the model is fully determined by the parameter values and the init
 #### Stochastic(nondeterministic) models
 Since it possesses some inherent randomness, the same set of parameter values and initial conditions will lead to an ensemble of different outputs
 
-Most of the real-world problems are nondeterministic, and this is the reason why we have to go through it. The answer is quite simple. We can use `Q` much less than we used before but insist on our choice. This enables the model to partially learn the solving algorithm. We need to modify the Q-learning algorithm a bit.
+Most of the real-world problems are nondeterministic, and this is the reason why we have to go through it. The answer is quite simple. We can use `Q` much less than we used before but insist on our choice. This enables the model to partially learn the solving algorithm. We need to modify the Q-learning algorithm a bit with a parameter called `learning_rate`.
 
 <br><br>
 
 ## *Q-network*
+
+This is what `Atari` used to beat the game by the algorithm itself. It is the network learning algorithm with hidden layers. Once the parameters are tuned, it knows how to address the given problem using its trained model.
 
 <br><br>
 
