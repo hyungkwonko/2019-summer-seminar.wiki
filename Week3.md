@@ -1,6 +1,13 @@
 # *Week 3: Q-learning on Nondeterministic Worlds & Q-network*
 
 ## *Q-learning on Nondeterministic Worlds*
+There are two types of models we can think of.
+
+#### Deterministic model: the output of the model is fully determined by the parameter values and the initial conditions
+
+#### Stochastic(nondeterministic) models: Since it possesses some inherent randomness, the same set of parameter values and initial conditions will lead to an ensemble of different outputs
+
+Most of the real-world problems are nondeterministic, and this is the reason why we have to go through it. The answer is quite simple. We can use `Q` much less than we used before but insist on our choice. This enables the model to partially learn the solving algorithm.
 
 <br><br>
 
