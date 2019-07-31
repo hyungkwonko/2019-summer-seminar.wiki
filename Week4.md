@@ -2,6 +2,10 @@
 
 ## *DQN*
 
+Two big issues
+- Correlations between samples
+- Non-stationary targets (Y label, Y hat)
+
 <br><br>
 
 ## *Implementation* 💻
