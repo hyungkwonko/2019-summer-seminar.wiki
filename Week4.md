@@ -6,6 +6,11 @@ Two big issues
 - Correlations between samples
 - Non-stationary targets (Y label, Y hat)
 
+Solution
+- Go deep
+- Capture and replay (Correlations between samples)
+- Separate networks: create a target network (Non-stationary targets)
+
 <br><br>
 
 ## *Implementation* 💻
