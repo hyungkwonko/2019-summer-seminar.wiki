@@ -1,4 +1,4 @@
-# *Week 3: Q-learning on Nondeterministic Worlds & Q-network*
+# *Week 4: Deep Q-Learning*
 
 ## *DQN*
 
